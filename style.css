@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+    margin: 0;
+    padding: 40px 0;
+    min-height: 100vh;
+}
+
+h2 {
+    margin-top: 0;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 8px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.box {
+    border: none;
+    padding: 28px 24px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 18px;
+    box-shadow: 0 6px 32px rgba(44, 62, 80, 0.10), 0 1.5px 4px rgba(44, 62, 80, 0.07);
+    transition: box-shadow 0.2s;
+}
+
+.box:hover {
+    box-shadow: 0 12px 40px rgba(44, 62, 80, 0.13), 0 2px 8px rgba(44, 62, 80, 0.10);
+}
+
+.form-container {
+    flex: 1;
+    min-width: 320px;
+}
+
+.right-stack {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 320px;
+}
+
+.output-display,
+.console-display {
+    flex: 1;
+}
+
+#dataForm div {
+    margin-bottom: 18px;
+}
+
+#dataForm label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #2d3a4b;
+    letter-spacing: 0.5px;
+}
+
+#dataForm input[type="text"],
+#dataForm input[type="email"],
+#dataForm input[type="password"],
+#dataForm input[type="tel"],
+#dataForm textarea,
+#dataForm select {
+    width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    border: 1.5px solid #b2bec3;
+    border-radius: 8px;
+    background: #f8fafc;
+    font-size: 15px;
+    transition: border 0.2s, box-shadow 0.2s;
+    outline: none;
+}
+
+#dataForm input:focus,
+#dataForm textarea:focus,
+#dataForm select:focus {
+    border-color: #4f8cff;
+    box-shadow: 0 0 0 2px #e3f0ff;
+    background: #fff;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-container input {
+    margin-right: 10px;
+    accent-color: #4f8cff;
+}
+
+.checkbox-container label {
+    margin-bottom: 0;
+    font-weight: 400;
+    color: #444;
+}
+
+button {
+    background: linear-gradient(90deg, #4f8cff 0%, #38b6ff 100%);
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #38b6ff 0%, #4f8cff 100%);
+    transform: translateY(-2px) scale(1.03);
+}
+
+pre, #htmlOutput, #cuacaOutput {
+    background: #f4f8fb;
+    padding: 16px 18px;
+    border: 1.5px solid #e3eaf1;
+    border-radius: 8px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-size: 15px;
+    color: #2d3a4b;
+    margin-bottom: 0;
+}
+
+#htmlOutput table {
+    width: 100%;
+    border-collapse: collapse;
+    background: transparent;
+    font-size: 15px;
+}
+
+#htmlOutput th, #htmlOutput td {
+    border: none;
+    padding: 10px 8px;
+    text-align: left;
+}
+
+#htmlOutput th {
+    background: #e3f0ff;
+    color: #2d3a4b;
+    font-weight: 600;
+    border-radius: 6px 6px 0 0;
+}
+
+#htmlOutput tr:nth-child(even) td {
+    background: #f8fafc;
+}
+
+#htmlOutput tr:nth-child(odd) td {
+    background: #f4f8fb;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input[type="password"],
+.password-wrapper input[type="text"] {
+    width: 100%;
+    padding-right: 40px;
+}
+
+#togglePassword {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    user-select: none;
+    font-size: 20px;
+    color: #4f8cff;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+#togglePassword:hover {
+    opacity: 1;
+}
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        gap: 24px;
+        padding: 0 10px;
+    }
+    .form-container, .right-stack {
+        min-width: 0;
+    }
+}

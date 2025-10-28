@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAMPILAN WEBSITE SEDERHANA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="box form-container">
+            <h2>MASUKKAN DATA DIRI</h2>
+            <form id="dataForm">
+                <div>
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" name="nama" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="password">Password:</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" name="password" required>
+                        <span id="togglePassword">👁️</span>
+                    </div>
+                </div>
+                <div>
+                    <label for="lokasi">Lokasi:</label>
+                    <select id="lokasi" name="lokasi" required>
+                        <option value="">-- Pilih Lokasi --</option>
+                        <option value="Samarinda">Samarinda</option>
+                        <option value="Balikpapan">Balikpapan</option>
+                        <option value="Tenggarong">Tenggarong</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="noHp">No. HP:</label>
+                    <input type="tel" id="noHp" name="noHp">
+                </div>
+                <div>
+                    <label for="pesan">Teks yang akan dikirimkan:</label>
+                    <textarea id="pesan" name="pesan" rows="4"></textarea>
+                </div>
+                <div class="checkbox-container">
+                    <input type="checkbox" id="setuju" name="setuju" required>
+                    <label for="setuju">Saya menyetujui syarat dan ketentuan</label>
+                </div>
+                <button type="submit">Kirim Data</button>
+            </form>
+        </div>
+        <div class="right-stack">
+
+            <div class="box output-display">
+                <h2>DATA YANG ANDA MASUKKAN AKAN TAMPIL DISINI</h2>
+                <div id="htmlOutput">(data akan muncul setelah data anda kirimkan)</div>
+                <div id="cuacaOutput">(Informasi cuaca berdasarkan lokasi anda akan ditampilkand di sini)</div>
+            </div>
+
+            <div class="box console-display">
+                <h2>Informasi Detail (Data Anda)</h2>
+                <p>(Data ini diambil berdasarkan waktu, tanggal, dan lokasi anda melalui konsol)</p>
+                <pre id="consoleOutput">(anda bisa juga memeriksa informasi ini di konsol F12)</pre>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
